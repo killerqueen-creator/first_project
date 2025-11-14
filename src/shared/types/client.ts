@@ -1,1 +1,3 @@
-export interface Client {}
+export interface Client {
+  name: string;
+}
